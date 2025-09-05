@@ -1,0 +1,480 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color:goldenrod
+}
+
+header, section, footer{
+    width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+
+
+header{
+    background-color: blueviolet;
+    height: 120px;
+}
+
+input, textarea {
+    
+    border: 1px solid #fc9803;
+    border-radius: 10px;
+    padding: 4px;
+    margin: auto;
+    width: 200px;    
+}
+
+#titulo{
+    width: 200px;
+    height: 120px;
+    float: left;
+    padding: 10px;
+    box-sizing: border-box;
+
+    }
+
+    h1{
+        margin-top:0;
+        font-size: 24px;
+    }
+
+    #botoneras{
+        width: 430px;
+        height: 120px;
+        float: right;
+    
+    }
+
+#botoneras ul{
+padding: 0;
+margin: 0;
+list-style-type: none;
+}
+
+#botoneras ul li{
+display: inline
+}
+
+#botoneras ul li a{
+display: inline-block;
+text-decoration: none;
+font-weight: bold;
+color: black;
+padding: 50px 44.5px;
+}
+
+
+#botoneras ul li a:hover{
+    background-color: rgb(17, 44, 94);
+    color: darkgoldenrod;
+    
+    
+}
+
+
+#contenido_principal{
+height: 400px;
+background-color: green;
+
+}
+
+#texto_izquierdo{
+  width: 320px;
+  height:380px ; 
+  float: left; 
+  background-color: yellow;
+  margin-top: 10px;
+  margin-left: 10px;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+#texto_izquierdo h2{
+    margin-top: 5px;
+}
+
+#texto_derecho{
+    width: 160px;
+    height: 380px;
+    float: right;
+    background-color: tomato;
+    margin: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+#texto_derecho h2{
+    margin-top: 5px;
+}
+#cita{
+    width: 440px;
+    float: right;
+    height: 150px;
+    background-color:cornflowerblue;
+    margin-top: 10px;
+}
+
+#foto_centro{
+  width: 440px; 
+  float: left; 
+  height: 220px;
+  margin-top: 10px;
+  margin-left: 10px;
+  background-image: url("images/playa.jpg");
+  background-size: cover;
+  background-position: center;
+
+}
+
+
+#contenido_video{
+    height: 555px;
+    background-color: darkseagreen;
+    padding-top: 0px;
+    margin-top: none;
+     
+}
+
+#contenido_video h2{
+    margin-top: 3px;
+    padding-top: 0px;
+    text-decoration: underline;
+   
+}
+
+.libreria{
+    width: 115px;
+}
+
+#contenido_formulario{
+    height: 410px;
+    background-color: rgb(171, 143, 188);
+    text-align: center;
+    margin-bottom: 15px;
+    
+}
+
+input[type="submit"]{
+  width: 100px;
+  padding: 5px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+#cita{
+    padding: 10px;
+    font-weight: bold;
+    font-size: 24px;
+    box-sizing: border-box;
+    margin-top: 10px;
+}
+
+#video1{
+    width: 550px;
+    float: left;
+}
+#pie{
+    height: 60px;
+    background-color:black;
+    color: red;
+    font-weight: bold;
+    text-align: center;
+    padding: 5px;
+    box-sizing: border-box;
+    text-align: center;
+    
+}
+
+@media all and (min-width: 600px) and (max-width: 1024px){
+    
+    
+    header, section, footer{
+        
+        width: 580px;
+
+        
+    }
+    
+    #titulo{
+        width: 150px;
+        
+        }
+    
+        h1{
+           
+            font-size: 22px;
+        }
+    
+        #botoneras{
+            width: 250px;
+            
+        
+        }
+    
+    #botoneras ul li a{
+    
+    padding: 50px 14.3px;
+    }
+    
+    
+    #botoneras ul li a:hover{
+        background-color: rgb(17, 44, 94);
+        color: darkgoldenrod;
+        
+        
+    }
+    
+    
+    #contenido_principal{
+    height: 550px;
+    background-color:black;
+    
+    }
+    
+    #texto_izquierdo{
+      width: 350px;
+      height:380px ; 
+      float: left; 
+      background-color: yellow;
+      margin-top: 10px;
+      margin-left: 10px;
+      padding: 10px;
+      box-sizing: border-box;
+    }
+    
+    #texto_izquierdo h2{
+        margin-top: 5px;
+    }
+    
+    #texto_derecho{
+        width: 200px;
+        height: 380px;
+        float: right;
+        background-color: tomato;
+        margin: 10px;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    
+    #texto_derecho h2{
+        margin-top: 5px;
+        width: 100%;
+    }
+    #cita{
+        display: none;
+    }   
+      #foto_centro{
+        width: 550px; 
+       margin-bottom:13px
+       
+    }
+    #contenido_video{
+        height: 600px;
+        background-color: darkseagreen;
+    }
+    
+    
+    #contenido_formulario{
+        height: 400px;
+        background-color: darkseagreen;
+        text-align: center;
+    } 
+ 
+    
+        input, textarea {
+    
+            border: 1px solid #fc9803;
+            border-radius: 10px;   
+        } 
+
+    
+    #cita{
+        padding: 10px;
+        font-weight: bold;
+        font-size: 24px;
+        box-sizing: border-box;
+        margin-top: 10px;
+    }
+    
+    #video1{
+        width: 550px;
+        float: left;
+    }
+    #pie{
+        height: 60px;
+        background-color:black;
+        color: red;
+        font-weight: bold;
+        text-align: center;
+        padding: auto;
+        box-sizing: border-box;
+        
+        
+    }
+
+    #pie h3{
+        text-align: center;
+        padding: auto;
+    }
+
+}/*Fin media 600px a 1023px*/
+
+@media all and (max-width: 600px){
+   body{
+    background-color:black
+   } 
+    
+    header, section, footer{
+        width: 100%;
+       
+    
+    }
+    
+    header{
+       width: 100%;
+        height: auto;
+    
+    }
+
+    
+    
+    #titulo{
+        width:100%;
+        height: auto;
+        float: none;
+       
+        }
+    
+        h1{
+        
+            text-align: center;
+        }
+    
+        #botoneras{
+            width: 100%;
+            height: auto;
+            float: none;
+        
+        }
+
+    #botoneras ul li{
+    display: block;
+    }
+    
+    #botoneras ul li a{
+    
+    padding: 20px 45px;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    }
+    
+    
+    #contenido_principal{
+    height: auto;
+        width: 100%;
+    }
+    
+    #texto_izquierdo{
+      width: 100%;
+      height:auto ; 
+      float: left; 
+      background-color: yellow;
+      margin-top: 10px;
+      margin-left: 5px;
+      padding: 10px;
+      box-sizing: border-box;
+    }
+    
+    #texto_izquierdo h2{
+        margin-bottom: auto;
+    }
+    
+    #texto_derecho{
+        width: 100%;
+        height: auto;
+        float: none;
+        background-color: tomato;
+        margin-top: 10px;
+        padding: 10px;
+        margin-left: 5px;
+        box-sizing: border-box;
+    }
+    #texto_derecho h2{
+        margin-top: 5px;
+    }
+    #cita{
+        width: 100%;
+        float: left;
+        height: 200px;
+        background-color:cornflowerblue;
+        margin-top: 10px;
+        margin-left: 10px;
+    }
+    
+    #foto_centro{
+      width: 100%; 
+      float: auto; 
+      height: 220px;
+      margin-top: 10px;
+      margin-left: 10px;
+      background-image: url(playa.jpg);
+      background-size: cover;
+      background-position: center;
+    
+    
+    }
+    #contenido_video{
+        height: 100%;
+        background-color: darkseagreen;
+    }
+    
+    #contenido_formulario{
+        height: auto;
+        background-color: darkseagreen;
+        text-align: center;    
+    }
+    
+    input, textarea {
+    
+        border: 1px solid #fc9803;
+        border-radius: 10px;   
+    } 
+    
+    #cita{
+        width: 100%;
+        padding: 10px;
+        font-weight: bold;
+        font-size: 24px;
+        box-sizing: border-box;
+        margin-top: 10px;
+        
+    }
+    
+    #video1{
+        width: 100%;
+        float: none;
+    }
+    #pie{
+        text-align: center;
+        width: 100%;
+        height: 30px;
+        background-color:black;
+        color: red;
+        font-weight: bold;
+        
+        
+        
+        
+    }
+    #pie h3{
+        text-align: center;
+        padding: auto;
+    }
+    
+
+}
+
+/*Fin media hasta 600px*/

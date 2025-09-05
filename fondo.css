@@ -1,0 +1,33 @@
+header, section, footer{
+    width: 960px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+header{
+    height: 80px;
+    background-color: chartreuse;
+}
+#marca{
+    width: 250px;
+    height: 80px;
+    float: left;
+    background-color: aquamarine;
+}
+
+#botonera_principal{
+    width: 400px;
+    height: 80px;
+    float: right;
+    background-color: brown;
+}
+
+#contenido_index{
+height: 800px;
+background-color: darkgoldenrod;
+}
+
+footer{
+    height: 150px;
+    background-color: darksalmon;
+}
